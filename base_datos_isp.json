@@ -1,0 +1,72 @@
+{
+  "fallas_masivas": [
+    {
+      "zona": "La Candelaria",
+      "estado": "activa",
+      "motivo": "Corte de fibra troncal por trabajos eléctricos en la avenida principal",
+      "tiempo_estimado": "3 horas"
+    }
+  ],
+  "planes": [
+    {"nombre": "Fibra 50 Mbps", "velocidad": "50 Mbps simétricos", "precio": "$20 USD/mes"},
+    {"nombre": "Fibra 100 Mbps", "velocidad": "100 Mbps simétricos", "precio": "$30 USD/mes"},
+    {"nombre": "Fibra 300 Mbps", "velocidad": "300 Mbps simétricos", "precio": "$45 USD/mes"}
+  ],
+  "clientes": [
+    {
+      "contrato": "CT-1001",
+      "cedula": "V-12345678",
+      "nombre": "Carlos Mendoza",
+      "telefono": "584121111111",
+      "zona": "La Candelaria",
+      "plan": "Fibra 100 Mbps",
+      "estado_servicio": "activo",
+      "deuda_usd": 0.0,
+      "ont_modelo": "Huawei HG8145V5"
+    },
+    {
+      "contrato": "CT-1002",
+      "cedula": "V-20456789",
+      "nombre": "María Rojas",
+      "telefono": "584142222222",
+      "zona": "Chacao",
+      "plan": "Fibra 50 Mbps",
+      "estado_servicio": "suspendido_deuda",
+      "deuda_usd": 25.0,
+      "ont_modelo": "ZTE F670L"
+    },
+    {
+      "contrato": "CT-1003",
+      "cedula": "V-25987654",
+      "nombre": "José Pérez",
+      "telefono": "584243333333",
+      "zona": "Los Palos Grandes",
+      "plan": "Fibra 100 Mbps",
+      "estado_servicio": "activo",
+      "deuda_usd": 0.0,
+      "ont_modelo": "Huawei HG8145V5"
+    },
+    {
+      "contrato": "CT-1004",
+      "cedula": "V-18111222",
+      "nombre": "Ana Gómez",
+      "telefono": "584164444444",
+      "zona": "Altamira",
+      "plan": "Fibra 50 Mbps",
+      "estado_servicio": "activo",
+      "deuda_usd": 0.0,
+      "ont_modelo": "TP-Link XC220-G3v"
+    },
+    {
+      "contrato": "CT-1005",
+      "cedula": "V-30555666",
+      "nombre": "Luis Torres",
+      "telefono": "584125555555",
+      "zona": "El Hatillo",
+      "plan": "Fibra 300 Mbps",
+      "estado_servicio": "activo",
+      "deuda_usd": 0.0,
+      "ont_modelo": "Nokia G-1425G-A"
+    }
+  ]
+}
